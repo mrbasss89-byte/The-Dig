@@ -1,0 +1,18 @@
+{
+  "name": "The Dig",
+  "short_name": "The Dig",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070608",
+  "theme_color": "#070608",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
